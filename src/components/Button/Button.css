@@ -1,0 +1,1 @@
+.btn{padding:.9rem 2rem;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;font-family:inherit;transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}.btn--primary{border:none;color:white;background:linear-gradient(135deg,var(--accent),#f472b6)}.btn--secondary{background:var(--btn-bg);color:inherit;border:1px solid var(--btn-border)}
