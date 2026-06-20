@@ -6,7 +6,7 @@ export const portfolioData = {
   location: "Chennai, India",
   email: "aarthikck@gmail.com",
   phone: "+91 63803 96988",
-  address: ["12 Vellalar Street,", "Abinimangalam,", "Musiri (T.K),", "Trichy - 621007"],
+  address: ["No 26, Jayaraj building,", "4th cross", "near deema fresh supermarket,", "telecom layout Main road,", "Aswath nagar,Thanisandra,", "Bengaluru,560077"],
   github: "github.com/yourgithub",
   linkedin: "linkedin.com/in/yourprofile",
   about: "Passionate Data Science graduate with deep expertise in AI, Machine Learning, and Full Stack Development. I build real-world applications — from ML prediction systems to finance automation, analytics dashboards, LLM pipelines, and cloud-based AI solutions.",
