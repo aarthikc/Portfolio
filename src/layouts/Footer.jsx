@@ -1,7 +1,6 @@
-export default function Footer({ t, dark }) {
-  // Placeholder for CV_BASE64 until defined
-  const CV_BASE64 = "";
+import resumePdf from "../assets/Aarthik_Resume.pdf";
 
+export default function Footer({ t, dark }) {
   return (
     <footer style={{
         position: "fixed", bottom: 0, left: 0, right: 0, zIndex: 100,
@@ -28,22 +27,8 @@ export default function Footer({ t, dark }) {
         }}>
           {/* Download CV */}
           <a
-            href={CV_BASE64 || "#"}
+            href={resumePdf}
             download="Aarthik_Chandrasekaran_Resume.pdf"
-            onClick={e => {
-              if (!CV_BASE64) {
-                e.preventDefault();
-                alert("CV_BASE64 is not set yet!");
-                return;
-              }
-              e.preventDefault();
-              const link = document.createElement("a");
-              link.href = CV_BASE64;
-              link.download = "Aarthik_Chandrasekaran_Resume.pdf";
-              document.body.appendChild(link);
-              link.click();
-              document.body.removeChild(link);
-            }}
             style={{
               display: "inline-flex", alignItems: "center", gap: "7px",
               background: "linear-gradient(135deg, var(--accent), #f472b6)",
